@@ -4,6 +4,12 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# don't push these
+case_studies/
+
+# also these
+py311_env/*
+
 # C extensions
 *.so
 
