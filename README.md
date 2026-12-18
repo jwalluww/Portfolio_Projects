@@ -1,8 +1,10 @@
-# Hi, I'm Justin 👋
+# Hi! Justin here
 
 I'm a data scientist with 10+ years of experience solving business problems using statistics, causal inference, and Bayesian methods. I work remotely at a tech startup and spend most of my time building models for businesses across several industries.
 
 I'm especially drawn to problems where the answer isn't obvious and the data is messy. Experimentation design, causal questions, uncertainty quantification, that's where I thrive.
+
+This repo is for here-and-there problems. Most of my active portfolio work lives [here:](https://github.com/jwalluww/marketingscience)
 
 ---
 
@@ -10,11 +12,11 @@ I'm especially drawn to problems where the answer isn't obvious and the data is 
 
 My focus areas, roughly in order of obsession:
 
-- **Bayesian inference** — hierarchical models, posterior predictive checks, prior sensitivity, PyMC
-- **Causal inference** — uplift modeling, diff-in-differences, synthetic control, quasi-experiments
-- **Experimentation** — A/B testing, sequential testing, CUPED, experiment framework design
-- **Marketing & growth analytics** — MMM, CLV, segmentation, propensity modeling
-- **Optimization** — linear programming for resource allocation and pricing decisions
+- **Bayesian inference** hierarchical models, posterior predictive checks, prior sensitivity, PyMC
+- **Causal inference** uplift modeling, diff-in-differences, synthetic control, quasi-experiments
+- **Experimentation** A/B testing, sequential testing, CUPED, experiment framework design
+- **Marketing & growth analytics** MMM, CLV, segmentation, propensity modeling
+- **Optimization** linear programming for resource allocation and pricing decisions
 
 ---
 
@@ -52,12 +54,12 @@ Snowflake · BigQuery · VSCode · Google Sheets · Git
 
 Right now I'm deepening my work in:
 
-- **Bayesian MMM** — marketing mix modeling with adstock and saturation curves in PyMC
-- **Geo-based incrementality testing** — synthetic control for market-level experiments
-- **Dual uplift modeling** — treatment effect heterogeneity for offer targeting
-- **CUPED / variance reduction** — making experiments faster without sacrificing rigor
+- **Bayesian MMM** marketing mix modeling with adstock and saturation curves in PyMC
+- **Geo-based incrementality testing** synthetic control for market-level experiments
+- **Dual uplift modeling** treatment effect heterogeneity for offer targeting
+- **CUPED / variance reduction** making experiments faster without sacrificing rigor
 
-Most of my active projects are synthetic-data-first: I build the method on clean controlled data, then port it to real problems at work.
+Most of my active projects are synthetic-data-first: I build the method on clean controlled data, then port it to real problems at work, where the data is not as pretty.
 
 ---
 
@@ -67,17 +69,16 @@ Most of my active projects are synthetic-data-first: I build the method on clean
 
 | Project | What it answers | Methods |
 |---|---|---|
-| [🏈 NFL Home Field Advantage](#) | Is HFA real and is it shrinking post-COVID? | Bayesian logistic regression, posterior over time |
-| [📺 Bayesian MMM](#) | Which marketing channels drive revenue? | PyMC-Marketing, adstock, budget allocation |
-| [🧪 Sequential A/B Testing](#) | Can we stop experiments early without inflating false positives? | Bayesian updating, ROPE stopping rule |
-| [📈 CLV — Hierarchical Bayes](#) | Which customers are worth retaining and how much should we spend? | BG/NBD, Gamma-Gamma, PyMC |
-| [🎯 Uplift for Promotions](#) | Who should actually get this offer? | EconML causal forest, persuadable segmentation |
+| [Bayesian MMM](#) | Which marketing channels drive revenue? | PyMC-Marketing, adstock, budget allocation |
+| [Sequential A/B Testing](#) | Can we stop experiments early without inflating false positives? | Bayesian updating, ROPE stopping rule |
+| [CLV, Hierarchical Bayes](#) | Which customers are worth retaining and how much should we spend? | BG/NBD, Gamma-Gamma, PyMC |
+| [Uplift for Promotions](#) | Who should actually get this offer? | EconML causal forest, persuadable segmentation |
 
 *Links go live as projects are published.*
 
 ---
 
-I'm **happily employed but curious** — always interested in conversations about interesting problems, especially in experimentation, causal inference, or Bayesian methods applied to real business decisions.
+I'm always interested in conversations about interesting problems, especially in experimentation, causal inference, or Bayesian methods applied to real world problems.
 
 ---
 
