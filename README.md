@@ -4,7 +4,7 @@ I'm a data scientist with 10+ years of experience solving business problems usin
 
 I'm especially drawn to problems where the answer isn't obvious and the data is messy. Experimentation design, causal questions, uncertainty quantification, that's where I thrive.
 
-This repo is for here-and-there problems. Most of my active portfolio work lives [here:](https://github.com/jwalluww/marketingscience)
+This repo is for here-and-there problems. Most of my active portfolio work lives [here.](https://github.com/jwalluww/marketingscience)
 
 ---
 
